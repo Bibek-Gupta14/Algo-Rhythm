@@ -120,6 +120,7 @@
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/0005-longest-palindromic-substring) |
 | [0053-maximum-subarray](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/0053-maximum-subarray) |
+| [0070-climbing-stairs](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/0070-climbing-stairs) |
 | [0091-decode-ways](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/0091-decode-ways) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/0124-binary-tree-maximum-path-sum) |
@@ -324,6 +325,7 @@
 ## Math
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/0070-climbing-stairs) |
 | [0268-missing-number](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/0268-missing-number) |
 ## Bit Manipulation
 |  |
@@ -352,4 +354,8 @@
 |  |
 | ------- |
 | [0797-all-paths-from-source-to-target](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/0797-all-paths-from-source-to-target) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
