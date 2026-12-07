@@ -129,6 +129,7 @@
 | [0213-house-robber-ii](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/0213-house-robber-ii) |
 | [0300-longest-increasing-subsequence](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/0300-longest-increasing-subsequence) |
 | [0509-fibonacci-number](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/0509-fibonacci-number) |
+| [0646-maximum-length-of-pair-chain](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/0646-maximum-length-of-pair-chain) |
 | [0647-palindromic-substrings](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/0647-palindromic-substrings) |
 ## Array
 |  |
@@ -164,6 +165,7 @@
 | [0525-contiguous-array](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/0525-contiguous-array) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/0540-single-element-in-a-sorted-array) |
 | [0560-subarray-sum-equals-k](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/0560-subarray-sum-equals-k) |
+| [0646-maximum-length-of-pair-chain](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/0646-maximum-length-of-pair-chain) |
 | [0713-subarray-product-less-than-k](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/0713-subarray-product-less-than-k) |
 | [0875-koko-eating-bananas](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/0875-koko-eating-bananas) |
 | [0904-fruit-into-baskets](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/0904-fruit-into-baskets) |
@@ -244,6 +246,7 @@
 | [0011-container-with-most-water](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/0011-container-with-most-water) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0134-gas-station](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/0134-gas-station) |
+| [0646-maximum-length-of-pair-chain](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/0646-maximum-length-of-pair-chain) |
 ## Sorting
 |  |
 | ------- |
@@ -253,6 +256,7 @@
 | [0347-top-k-frequent-elements](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/0347-top-k-frequent-elements) |
 | [0414-third-maximum-number](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/0414-third-maximum-number) |
 | [0475-heaters](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/0475-heaters) |
+| [0646-maximum-length-of-pair-chain](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/0646-maximum-length-of-pair-chain) |
 ## String
 |  |
 | ------- |
@@ -372,4 +376,5 @@
 |  |
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/0300-longest-increasing-subsequence) |
+| [0646-maximum-length-of-pair-chain](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/0646-maximum-length-of-pair-chain) |
 <!---LeetCode Topics End-->
