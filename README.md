@@ -131,6 +131,7 @@
 | [0509-fibonacci-number](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/0509-fibonacci-number) |
 | [0646-maximum-length-of-pair-chain](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/0646-maximum-length-of-pair-chain) |
 | [0647-palindromic-substrings](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/0647-palindromic-substrings) |
+| [1048-longest-string-chain](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/1048-longest-string-chain) |
 ## Array
 |  |
 | ------- |
@@ -173,6 +174,7 @@
 | [0992-subarrays-with-k-different-integers](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/0992-subarrays-with-k-different-integers) |
 | [1004-max-consecutive-ones-iii](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/1004-max-consecutive-ones-iii) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/1011-capacity-to-ship-packages-within-d-days) |
+| [1048-longest-string-chain](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/1048-longest-string-chain) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [3355-zero-array-transformation-i](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/3355-zero-array-transformation-i) |
 ## Hash Table
@@ -190,6 +192,7 @@
 | [0904-fruit-into-baskets](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/0904-fruit-into-baskets) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0992-subarrays-with-k-different-integers](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/0992-subarrays-with-k-different-integers) |
+| [1048-longest-string-chain](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/1048-longest-string-chain) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 ## Divide and Conquer
 |  |
@@ -239,6 +242,7 @@
 | [0475-heaters](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/0475-heaters) |
 | [0567-permutation-in-string](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/0567-permutation-in-string) |
 | [0647-palindromic-substrings](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/0647-palindromic-substrings) |
+| [1048-longest-string-chain](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/1048-longest-string-chain) |
 | [1768-merge-strings-alternately](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/1768-merge-strings-alternately) |
 ## Greedy
 |  |
@@ -257,6 +261,7 @@
 | [0414-third-maximum-number](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/0414-third-maximum-number) |
 | [0475-heaters](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/0475-heaters) |
 | [0646-maximum-length-of-pair-chain](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/0646-maximum-length-of-pair-chain) |
+| [1048-longest-string-chain](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/1048-longest-string-chain) |
 ## String
 |  |
 | ------- |
@@ -271,6 +276,7 @@
 | [0567-permutation-in-string](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/0567-permutation-in-string) |
 | [0647-palindromic-substrings](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/0647-palindromic-substrings) |
 | [0796-rotate-string](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/0796-rotate-string) |
+| [1048-longest-string-chain](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/1048-longest-string-chain) |
 | [1768-merge-strings-alternately](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/1768-merge-strings-alternately) |
 ## Manacher
 |  |
