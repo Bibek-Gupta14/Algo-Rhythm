@@ -133,6 +133,7 @@
 | [0646-maximum-length-of-pair-chain](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/0646-maximum-length-of-pair-chain) |
 | [0647-palindromic-substrings](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/0647-palindromic-substrings) |
 | [1048-longest-string-chain](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/1048-longest-string-chain) |
+| [1092-shortest-common-supersequence](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/1092-shortest-common-supersequence) |
 | [1143-longest-common-subsequence](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/1143-longest-common-subsequence) |
 ## Array
 |  |
@@ -280,6 +281,7 @@
 | [0647-palindromic-substrings](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/0647-palindromic-substrings) |
 | [0796-rotate-string](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/0796-rotate-string) |
 | [1048-longest-string-chain](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/1048-longest-string-chain) |
+| [1092-shortest-common-supersequence](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/1092-shortest-common-supersequence) |
 | [1143-longest-common-subsequence](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/1143-longest-common-subsequence) |
 | [1768-merge-strings-alternately](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/1768-merge-strings-alternately) |
 ## Manacher
@@ -390,5 +392,6 @@
 ## Longest Common Subsequence
 |  |
 | ------- |
+| [1092-shortest-common-supersequence](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/1092-shortest-common-supersequence) |
 | [1143-longest-common-subsequence](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/1143-longest-common-subsequence) |
 <!---LeetCode Topics End-->
