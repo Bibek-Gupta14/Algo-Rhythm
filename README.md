@@ -135,6 +135,7 @@
 | [1048-longest-string-chain](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/1048-longest-string-chain) |
 | [1092-shortest-common-supersequence](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/1092-shortest-common-supersequence) |
 | [1143-longest-common-subsequence](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/1143-longest-common-subsequence) |
+| [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
 ## Array
 |  |
 | ------- |
@@ -283,6 +284,7 @@
 | [1048-longest-string-chain](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/1048-longest-string-chain) |
 | [1092-shortest-common-supersequence](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/1092-shortest-common-supersequence) |
 | [1143-longest-common-subsequence](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/1143-longest-common-subsequence) |
+| [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
 | [1768-merge-strings-alternately](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/1768-merge-strings-alternately) |
 ## Manacher
 |  |
