@@ -130,6 +130,7 @@
 | [0213-house-robber-ii](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/0213-house-robber-ii) |
 | [0300-longest-increasing-subsequence](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/0300-longest-increasing-subsequence) |
 | [0509-fibonacci-number](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/0509-fibonacci-number) |
+| [0516-longest-palindromic-subsequence](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/0516-longest-palindromic-subsequence) |
 | [0646-maximum-length-of-pair-chain](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/0646-maximum-length-of-pair-chain) |
 | [0647-palindromic-substrings](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/0647-palindromic-substrings) |
 | [1048-longest-string-chain](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/1048-longest-string-chain) |
@@ -278,6 +279,7 @@
 | [0151-reverse-words-in-a-string](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/0151-reverse-words-in-a-string) |
 | [0205-isomorphic-strings](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/0205-isomorphic-strings) |
 | [0443-string-compression](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/0443-string-compression) |
+| [0516-longest-palindromic-subsequence](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/0516-longest-palindromic-subsequence) |
 | [0567-permutation-in-string](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/0567-permutation-in-string) |
 | [0647-palindromic-substrings](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/0647-palindromic-substrings) |
 | [0796-rotate-string](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/0796-rotate-string) |
