@@ -120,6 +120,7 @@
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/0005-longest-palindromic-substring) |
 | [0053-maximum-subarray](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/0053-maximum-subarray) |
+| [0062-unique-paths](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/0070-climbing-stairs) |
 | [0072-edit-distance](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/0072-edit-distance) |
 | [0091-decode-ways](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/0091-decode-ways) |
@@ -351,6 +352,7 @@
 ## Math
 |  |
 | ------- |
+| [0062-unique-paths](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/0070-climbing-stairs) |
 | [0268-missing-number](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/0268-missing-number) |
 | [0509-fibonacci-number](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/0509-fibonacci-number) |
@@ -401,4 +403,8 @@
 | [0583-delete-operation-for-two-strings](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/0583-delete-operation-for-two-strings) |
 | [1092-shortest-common-supersequence](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/1092-shortest-common-supersequence) |
 | [1143-longest-common-subsequence](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/1143-longest-common-subsequence) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->
