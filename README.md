@@ -121,6 +121,7 @@
 | [0005-longest-palindromic-substring](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/0005-longest-palindromic-substring) |
 | [0053-maximum-subarray](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/0053-maximum-subarray) |
 | [0062-unique-paths](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/0062-unique-paths) |
+| [0064-minimum-path-sum](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/0064-minimum-path-sum) |
 | [0070-climbing-stairs](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/0070-climbing-stairs) |
 | [0072-edit-distance](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/0072-edit-distance) |
 | [0091-decode-ways](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/0091-decode-ways) |
@@ -148,6 +149,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0053-maximum-subarray](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/0053-maximum-subarray) |
+| [0064-minimum-path-sum](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/0064-minimum-path-sum) |
 | [0074-search-a-2d-matrix](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/0074-search-a-2d-matrix) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
@@ -327,6 +329,7 @@
 ## Matrix
 |  |
 | ------- |
+| [0064-minimum-path-sum](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/0064-minimum-path-sum) |
 | [0074-search-a-2d-matrix](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/0074-search-a-2d-matrix) |
 | [0200-number-of-islands](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/0200-number-of-islands) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Bibek-Gupta14/Algo-Rhythm/tree/master/0240-search-a-2d-matrix-ii) |
